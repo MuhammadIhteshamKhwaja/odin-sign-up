@@ -1,0 +1,145 @@
+
+body {
+background-image: url("svg/season.svg");
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-position: bottom center;
+font-family: "Roboto Condensed", sans-serif;
+
+
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+
+color: rgb(255, 255, 255);
+
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  background-color: rgba(240, 248, 255, 0.089);
+  justify-content: center;
+  padding: 3vw;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.507);
+  transition: ease-in-out all  0.2s;
+}
+.main:hover{
+
+  border: 1px solid rgba(255, 255, 255, 0.849);
+  padding: 3.2vw;
+}
+
+
+
+.row{
+  display: flex;
+  justify-content: space-between;
+  margin: 1vh;
+}
+
+.row>div{
+  display: flex;
+  flex-direction: column;
+  margin: 2vh;
+
+}
+
+.sign-up-btn{
+  width: 9rem;
+  height: 2rem;
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.829);
+  border: 1px solid rgba(255, 255, 255, 0.507);
+
+  border-radius: 10px;
+  background-color: transparent;
+  margin-top: 4vh;
+  transition: all 0.2s ease-in-out
+}
+.sign-up-btn:hover{
+ width: 10rem;
+ border: 1px solid rgb(255, 255, 255);
+}
+
+.main>h1{
+  font-family: "BBH Sans Bartle", sans-serif;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+  font-size: xx-large;
+  margin-bottom: 10vh;
+}
+
+input{
+  all: unset;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.507);
+  position: relative;
+
+}
+::placeholder{
+  color: transparent;
+  user-select: none;
+}
+.row>div{
+  position: relative;
+
+}
+
+
+label{
+  position: absolute;  
+  top: 0;
+  left: 3px;
+  transition: all 0.2s ease-in-out;
+  color: rgba(255, 255, 255, 0.507);
+  pointer-events: none;
+}
+
+input:focus + label , input:not(:placeholder-shown) + label {
+ top: -21px;
+ left: 0;
+ color: rgba(255, 255, 255);
+ font-size: large;
+
+}
+
+input:focus , input:not(:placeholder-shown){
+   border-bottom: 1px solid rgb(255, 255, 255);
+
+}
+
+input:focus:invalid{
+  border-bottom: 1px solid red;
+
+}
+
+input:focus:valid{
+  border-bottom: 1px solid rgb(0, 255, 0);
+}
+
+@media screen and (max-width: 750px) {  
+  
+  .row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+  }
+  .main>h1{
+    margin: 3vh;
+  }
+  .sign-up-btn{
+    margin:4vh ;
+  }
+}

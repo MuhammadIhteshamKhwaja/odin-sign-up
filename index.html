@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="main">
+
+        <h1>Let's Go</h1>
+
+        <div class="row">
+        <div>
+        <input type="text" id="surname" name="surname" placeholder="First Name" minlength="3" maxlength="12" required>
+        <label for="Surname">First Name</label>
+        </div>
+        <div>
+        <input type="text" id="last-name" name="last-name" placeholder="Last Name" minlength="3" maxlength="12" required>
+        <label for="Last-Name">Last Name</label>
+        </div>
+        </div>
+
+        <div class="row">
+        <div> 
+        <input type="email" id="email" name="email" placeholder="Email" required>
+        <label for="email">Email</label>
+        </div>   
+        <div>
+        <input type="tel" id="phone" name="phone" type="tel" placeholder="Phone" >
+        <label for="phone">Phone</label>
+        </div>   
+        </div>
+
+        <div class="row">
+        <div>
+        <input type="password" name="password" id="password" placeholder="Password" required>
+        <label for="password">Password</label> 
+        </div>
+        <div>
+        <input type="password" name="confirm-password" id="confirm-password" placeholder="Confirm Password" required>
+        <label for="confirm-password">Confirm Password</label>
+        </div>
+        </div>
+
+        <button type="submit" class="sign-up-btn">Sign Up</button>
+
+    </form>
+
+
+</body>
+</html>
